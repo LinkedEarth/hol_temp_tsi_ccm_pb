@@ -1,4 +1,4 @@
-name: holoccm_livecedar
+name: holoccm
 channels:
   - conda-forge
   - defaults
