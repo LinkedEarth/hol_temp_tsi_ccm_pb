@@ -17,12 +17,6 @@ project:
   bibliography:
     - references.bib
   github: https://github.com/LinkedEarth/hol_temp_tsi_ccm_pb
-  binder: https://mybinder.org/v2/gh/LinkedEarth/hol_temp_tsi_ccm_pb/main
-  jupyter:
-    binder:
-      url: https://mybinder.org
-      repo: LinkedEarth/hol_temp_tsi_ccm_pb
-      ref: main
   static_files:
     - figures
 
@@ -96,6 +90,9 @@ project:
 
 site:
   template: book-theme
+  actions:
+    - title: Launch on Binder
+      url: https://mybinder.org/v2/gh/LinkedEarth/hol_temp_tsi_ccm_pb/main
   options:
     header: {}
     logo: logo.png
